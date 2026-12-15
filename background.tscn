@@ -1,0 +1,84 @@
+[gd_scene format=3 uid="uid://dqtvarrbdob7v"]
+
+[ext_resource type="Texture2D" uid="uid://c7fg07b53b2bd" path="res://images/backgrounds/backgroundmain.png" id="1_i7s6n"]
+[ext_resource type="Texture2D" uid="uid://dr1ncjx357nqa" path="res://images/mainroom/fire/firesheet.png" id="2_xehqc"]
+
+[sub_resource type="ImageTexture" id="ImageTexture_alm5g"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_splo0"]
+atlas = ExtResource("2_xehqc")
+region = Rect2(0, 0, 1500, 1500)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_eq6nc"]
+atlas = ExtResource("2_xehqc")
+region = Rect2(1500, 0, 1500, 1500)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bpugw"]
+atlas = ExtResource("2_xehqc")
+region = Rect2(3000, 0, 1500, 1500)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gjjrj"]
+atlas = ExtResource("2_xehqc")
+region = Rect2(4500, 0, 1500, 1500)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vvxqx"]
+atlas = ExtResource("2_xehqc")
+region = Rect2(6000, 0, 1500, 1500)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cdpnt"]
+atlas = ExtResource("2_xehqc")
+region = Rect2(7500, 0, 1500, 1500)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8u6ia"]
+atlas = ExtResource("2_xehqc")
+region = Rect2(9000, 0, 1500, 1500)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6i7po"]
+atlas = ExtResource("2_xehqc")
+region = Rect2(10500, 0, 1500, 1500)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_alm5g"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_splo0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_eq6nc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bpugw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gjjrj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vvxqx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cdpnt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8u6ia")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6i7po")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="background" type="Sprite2D" unique_id=1102024787]
+texture = SubResource("ImageTexture_alm5g")
+
+[node name="Backgroundmain" type="Sprite2D" parent="." unique_id=122167925]
+position = Vector2(1, 1)
+texture = ExtResource("1_i7s6n")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1763446792]
+position = Vector2(-6.000002, 70)
+scale = Vector2(0.24800001, 0.22666667)
+sprite_frames = SubResource("SpriteFrames_alm5g")
+autoplay = "default"
+frame_progress = 0.30954528

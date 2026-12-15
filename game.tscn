@@ -1,12 +1,27 @@
 [gd_scene format=3 uid="uid://mtk5stiloorl"]
 
 [ext_resource type="PackedScene" uid="uid://dl4akh43finf1" path="res://player.tscn" id="1_80nbo"]
+[ext_resource type="PackedScene" uid="uid://dqtvarrbdob7v" path="res://background.tscn" id="1_e2o6t"]
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_80nbo"]
+distance = 2.0
 
 [node name="Game" type="Node2D" unique_id=251155093]
 
+[node name="background" parent="." unique_id=1102024787 instance=ExtResource("1_e2o6t")]
+position = Vector2(0, -148)
+
 [node name="Player" parent="." unique_id=1787621496 instance=ExtResource("1_80nbo")]
-position = Vector2(-1513, 460)
+position = Vector2(-849, 383)
+scale = Vector2(0.8, 0.8)
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=675651554]
 offset = Vector2(0, -150)
 zoom = Vector2(0.3, 0.3)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1905078633]
+position = Vector2(-402, 462)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=2040801009]
+position = Vector2(-59, 152)
+shape = SubResource("WorldBoundaryShape2D_80nbo")
