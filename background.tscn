@@ -2,6 +2,11 @@
 
 [ext_resource type="Texture2D" uid="uid://c7fg07b53b2bd" path="res://images/backgrounds/backgroundmain.png" id="1_i7s6n"]
 [ext_resource type="Texture2D" uid="uid://dr1ncjx357nqa" path="res://images/mainroom/fire/firesheet.png" id="2_xehqc"]
+[ext_resource type="Texture2D" uid="uid://ctyns12n3uwj" path="res://images/mainroom/deskNew.png" id="3_eq6nc"]
+[ext_resource type="Script" uid="uid://108jgcs4f07n" path="res://area_2d.gd" id="4_bpugw"]
+[ext_resource type="Texture2D" uid="uid://cs6a4wubi110a" path="res://images/mainroom/door_open.png" id="5_bpugw"]
+[ext_resource type="Texture2D" uid="uid://oq3ous4iykdp" path="res://images/mainroom/door_closed.png" id="5_gjjrj"]
+[ext_resource type="Texture2D" uid="uid://bgfp376lucvam" path="res://images/mainroom/doorway_right.png" id="7_gjjrj"]
 
 [sub_resource type="ImageTexture" id="ImageTexture_alm5g"]
 
@@ -69,16 +74,41 @@ animations = [{
 "speed": 5.0
 }]
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vvxqx"]
+size = Vector2(413, 1253.5)
+
 [node name="background" type="Sprite2D" unique_id=1102024787]
 texture = SubResource("ImageTexture_alm5g")
 
 [node name="Backgroundmain" type="Sprite2D" parent="." unique_id=122167925]
-position = Vector2(1, 1)
+position = Vector2(1919.7501, 1079.7189)
+scale = Vector2(1.0001302, 1.0002605)
 texture = ExtResource("1_i7s6n")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1763446792]
-position = Vector2(-6.000002, 70)
-scale = Vector2(0.24800001, 0.22666667)
+position = Vector2(1911.8435, 1111.75)
+scale = Vector2(0.3188752, 0.27700004)
 sprite_frames = SubResource("SpriteFrames_alm5g")
 autoplay = "default"
-frame_progress = 0.30954528
+frame_progress = 0.86845237
+
+[node name="desk" type="Sprite2D" parent="." unique_id=1754993789]
+position = Vector2(1916, 1083)
+texture = ExtResource("3_eq6nc")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=389498212]
+script = ExtResource("4_bpugw")
+closed_texture = ExtResource("5_gjjrj")
+open_texture = ExtResource("5_bpugw")
+
+[node name="Sprite2D" type="Sprite2D" parent="Area2D" unique_id=645604952]
+position = Vector2(1932, 1064)
+texture = ExtResource("5_gjjrj")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1760449824]
+position = Vector2(3556.5, 1039)
+shape = SubResource("RectangleShape2D_vvxqx")
+
+[node name="Sprite2D2" type="Sprite2D" parent="Area2D" unique_id=2133105129]
+position = Vector2(1935, 1065)
+texture = ExtResource("7_gjjrj")

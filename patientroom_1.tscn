@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://dx1f4mo8t51ok"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_xvohf"]
+load_path = "res://.godot/imported/VetMedicalRoom.png-d9e4a9fead2ae1f246090b8c2f9b35e8.ctex"
+
+[node name="patientroom1" type="Node2D" unique_id=2140356608]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1518048038]
+position = Vector2(1920, 1079.5)
+scale = Vector2(1, 1.000463)
+texture = SubResource("CompressedTexture2D_xvohf")

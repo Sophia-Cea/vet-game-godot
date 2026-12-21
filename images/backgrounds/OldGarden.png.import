@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cs1vb8y0b0hrr"
-path="res://.godot/imported/Garden2.png-b18e007228183087ce734fd662971a9c.ctex"
+uid="uid://bq7g3v2sm4go5"
+path="res://.godot/imported/OldGarden.png-cc8ace5bea196abeb9f3692174a75fe4.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://images/backgrounds/Garden2.png"
-dest_files=["res://.godot/imported/Garden2.png-b18e007228183087ce734fd662971a9c.ctex"]
+source_file="res://images/backgrounds/OldGarden.png"
+dest_files=["res://.godot/imported/OldGarden.png-cc8ace5bea196abeb9f3692174a75fe4.ctex"]
 
 [params]
 

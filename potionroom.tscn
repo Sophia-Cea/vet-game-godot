@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://cnp6fsry75sg6"]
+
+[ext_resource type="Texture2D" uid="uid://41kuexrxyhry" path="res://images/backgrounds/potionroom.png" id="1_cv22k"]
+
+[node name="potionroom" type="Node2D" unique_id=2020260413]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2042422832]
+position = Vector2(1920, 1080)
+scale = Vector2(1, 1.0000001)
+texture = ExtResource("1_cv22k")
