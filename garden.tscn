@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://fpf7fvi0soll"]
 
 [ext_resource type="Texture2D" uid="uid://bq7g3v2sm4go5" path="res://images/backgrounds/OldGarden.png" id="1_m30i6"]
+[ext_resource type="Texture2D" uid="uid://cwp8pgnl0pq0v" path="res://images/backgrounds/sky.png" id="2_2vcl1"]
 
 [node name="garden" type="Node2D" unique_id=793700552]
 
@@ -8,3 +9,9 @@
 position = Vector2(3841.5, 1080)
 scale = Vector2(1.0003906, 1)
 texture = ExtResource("1_m30i6")
+
+[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=2010226017]
+z_index = -1
+position = Vector2(3842.5002, 1080.5)
+scale = Vector2(6.285598, 4.7139735)
+texture = ExtResource("2_2vcl1")

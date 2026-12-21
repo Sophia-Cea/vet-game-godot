@@ -3,6 +3,7 @@
 [ext_resource type="Texture2D" uid="uid://cd0h4cimiibwu" path="res://images/ui/arrow.png" id="1_fyqef"]
 [ext_resource type="Script" uid="uid://bdakogxh7y418" path="res://ui.gd" id="1_m6e0p"]
 [ext_resource type="Texture2D" uid="uid://c8n4mvci2sali" path="res://images/ui/down_arrow.png" id="3_27fn8"]
+[ext_resource type="Texture2D" uid="uid://dv18j13orh4y4" path="res://images/ui/map.png" id="4_nltto"]
 
 [node name="Control" type="Control" unique_id=532253141]
 layout_mode = 3
@@ -54,7 +55,7 @@ grow_horizontal = 2
 grow_vertical = 0
 texture_normal = ExtResource("3_27fn8")
 
-[node name="TextureButton" type="TextureButton" parent="." unique_id=1327615151]
+[node name="uparrow" type="TextureButton" parent="." unique_id=1327615151]
 layout_mode = 1
 anchors_preset = 5
 anchor_left = 0.5
@@ -66,7 +67,19 @@ grow_horizontal = 2
 texture_normal = ExtResource("3_27fn8")
 flip_v = true
 
+[node name="mapuibutton" type="TextureButton" parent="." unique_id=1032350561]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -300.0
+offset_bottom = 300.0
+grow_horizontal = 0
+texture_normal = ExtResource("4_nltto")
+
 [connection signal="pressed" from="leftarrow" to="." method="_on_btn_left_pressed"]
 [connection signal="pressed" from="rightarrow" to="." method="_on_btn_right_pressed"]
 [connection signal="pressed" from="downarrow" to="." method="_on_downarrow_pressed"]
-[connection signal="pressed" from="TextureButton" to="." method="_on_up_button_pressed"]
+[connection signal="pressed" from="downarrow" to="." method="_on_btn_bottom_pressed"]
+[connection signal="pressed" from="uparrow" to="." method="_on_up_button_pressed"]
+[connection signal="pressed" from="uparrow" to="." method="_on_btn_top_pressed"]

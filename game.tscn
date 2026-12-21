@@ -5,6 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://cnp6fsry75sg6" path="res://potionroom.tscn" id="3_ryrav"]
 [ext_resource type="PackedScene" uid="uid://dx1f4mo8t51ok" path="res://patientroom_1.tscn" id="5_7jktm"]
 [ext_resource type="PackedScene" uid="uid://wc520vvrafjw" path="res://ui.tscn" id="5_eow3j"]
+[ext_resource type="PackedScene" uid="uid://fpf7fvi0soll" path="res://garden.tscn" id="6_ryrav"]
 
 [node name="Game" type="Node2D" unique_id=251155093]
 script = ExtResource("1_7jktm")
@@ -37,3 +38,6 @@ position = Vector2(3842, 2162)
 
 [node name="patientroom3" parent="." unique_id=1797641567 instance=ExtResource("5_7jktm")]
 position = Vector2(-3837, 2161)
+
+[node name="garden" parent="." unique_id=793700552 instance=ExtResource("6_ryrav")]
+position = Vector2(-1, 4320)
