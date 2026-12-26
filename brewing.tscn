@@ -1,0 +1,76 @@
+[gd_scene format=3 uid="uid://cx3abkwaq85jv"]
+
+[ext_resource type="Script" uid="uid://bpno4i4ck7jj4" path="res://brewing.gd" id="1_12jf0"]
+[ext_resource type="Texture2D" uid="uid://cqhibxnt0kcj4" path="res://images/Brew Room/Scroll_UI.png" id="1_jb4rq"]
+[ext_resource type="Texture2D" uid="uid://bvbupjp8l8t70" path="res://images/potionRoom/ui/potioningredientsui.png" id="2_kwwbn"]
+[ext_resource type="Texture2D" uid="uid://6fv66rng038w" path="res://images/ui/x_button.png" id="3_kwwbn"]
+[ext_resource type="Script" uid="uid://ceo4cembae5rj" path="res://cauldron_drop_zone.gd" id="4_4h6b2"]
+
+[node name="brewing" type="Node2D" unique_id=822523855]
+script = ExtResource("1_12jf0")
+
+[node name="background" type="Node2D" parent="." unique_id=1470868542]
+
+[node name="scroll" type="Sprite2D" parent="." unique_id=853318538]
+position = Vector2(1937, 1867)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("1_jb4rq")
+
+[node name="CauldronIngredients" type="HBoxContainer" parent="scroll" unique_id=87493905]
+offset_left = -2180.0
+offset_top = -392.0
+offset_right = -1334.0
+offset_bottom = 158.0
+
+[node name="ingredientMenuUi" type="Node2D" parent="." unique_id=1299178274]
+
+[node name="image" type="Sprite2D" parent="ingredientMenuUi" unique_id=1826958877]
+position = Vector2(1926, 849)
+scale = Vector2(0.8, 0.8)
+texture = ExtResource("2_kwwbn")
+
+[node name="IngredientsScroll" type="ScrollContainer" parent="ingredientMenuUi" unique_id=491664640]
+offset_left = 658.0
+offset_top = 275.0
+offset_right = 1784.0
+offset_bottom = 697.0
+
+[node name="IngredientsGrid" type="GridContainer" parent="ingredientMenuUi/IngredientsScroll" unique_id=1984479484]
+layout_mode = 2
+
+[node name="PotionsScroll" type="ScrollContainer" parent="ingredientMenuUi" unique_id=931667031]
+offset_left = 2105.0
+offset_top = 281.0
+offset_right = 3237.0
+offset_bottom = 676.0
+
+[node name="PotionsGrid" type="GridContainer" parent="ingredientMenuUi/PotionsScroll" unique_id=2048844110]
+layout_mode = 2
+
+[node name="CauldronDropZone" type="Control" parent="." unique_id=1767658984]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 1568.0
+offset_top = 1190.0
+offset_right = 2249.0
+offset_bottom = 1476.0
+script = ExtResource("4_4h6b2")
+
+[node name="BrewButton" type="Button" parent="." unique_id=1276990034]
+offset_left = 1624.0
+offset_top = 1984.0
+offset_right = 2226.0
+offset_bottom = 2122.0
+text = "Brew"
+
+[node name="xbutton" type="TextureButton" parent="." unique_id=1090753000]
+offset_left = 433.99994
+offset_top = 30.0
+offset_right = 1241.0
+offset_bottom = 837.0
+scale = Vector2(0.17, 0.17)
+offset_transform_enabled = true
+texture_normal = ExtResource("3_kwwbn")
+stretch_mode = 4
+
+[connection signal="pressed" from="xbutton" to="." method="_on_xbutton_pressed"]

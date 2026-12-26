@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://mtk5stiloorl"]
 
 [ext_resource type="Script" uid="uid://bk4dg00rltaoc" path="res://game.gd" id="1_7jktm"]
-[ext_resource type="PackedScene" uid="uid://dqtvarrbdob7v" path="res://background.tscn" id="1_e2o6t"]
+[ext_resource type="PackedScene" uid="uid://qqi5bfrminvj" path="res://mainroom.tscn" id="2_ryrav"]
 [ext_resource type="PackedScene" uid="uid://cnp6fsry75sg6" path="res://potionroom.tscn" id="3_ryrav"]
 [ext_resource type="PackedScene" uid="uid://dx1f4mo8t51ok" path="res://patientroom_1.tscn" id="5_7jktm"]
 [ext_resource type="PackedScene" uid="uid://wc520vvrafjw" path="res://ui.tscn" id="5_eow3j"]
@@ -10,7 +10,7 @@
 [node name="Game" type="Node2D" unique_id=251155093]
 script = ExtResource("1_7jktm")
 
-[node name="background" parent="." unique_id=1102024787 instance=ExtResource("1_e2o6t")]
+[node name="mainroom" parent="." unique_id=1102024787 instance=ExtResource("2_ryrav")]
 
 [node name="potionroom" parent="." unique_id=2020260413 instance=ExtResource("3_ryrav")]
 position = Vector2(-3839, 0)

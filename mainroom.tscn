@@ -1,0 +1,144 @@
+[gd_scene format=3 uid="uid://qqi5bfrminvj"]
+
+[ext_resource type="Texture2D" uid="uid://c3pdvfx12dgn7" path="res://images/Main Room/Wallpaper.png" id="1_ooabc"]
+[ext_resource type="Texture2D" uid="uid://bcwfkte1hsrsv" path="res://images/Main Room/Floor.png" id="2_hm42l"]
+[ext_resource type="Texture2D" uid="uid://d0t8psbaad8us" path="res://images/Main Room/Pillars.png" id="3_m3is6"]
+[ext_resource type="Texture2D" uid="uid://cudp5yxod4v7e" path="res://images/Main Room/Fireplace/Fireplace Inside.png" id="4_x2edj"]
+[ext_resource type="Texture2D" uid="uid://dr1ncjx357nqa" path="res://images/mainroom/fire/firesheet.png" id="5_x80mo"]
+[ext_resource type="Texture2D" uid="uid://1gwkpi4a6g6t" path="res://images/Main Room/Fireplace/Fireplace Outside.png" id="6_80elh"]
+[ext_resource type="Texture2D" uid="uid://ctyns12n3uwj" path="res://images/mainroom/deskNew.png" id="7_it0sf"]
+[ext_resource type="Script" uid="uid://rg3w7fsri73i" path="res://door.tscn.gd" id="8_ooabc"]
+[ext_resource type="Texture2D" uid="uid://oq3ous4iykdp" path="res://images/mainroom/door_closed.png" id="9_7r2q6"]
+[ext_resource type="Texture2D" uid="uid://cs6a4wubi110a" path="res://images/mainroom/door_open.png" id="10_fxu7p"]
+[ext_resource type="Texture2D" uid="uid://bgfp376lucvam" path="res://images/mainroom/doorway_right.png" id="11_l2ek2"]
+
+[sub_resource type="ImageTexture" id="ImageTexture_alm5g"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_alm5g"]
+size = Vector2(1019, 567)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_splo0"]
+atlas = ExtResource("5_x80mo")
+region = Rect2(0, 0, 1500, 1500)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_eq6nc"]
+atlas = ExtResource("5_x80mo")
+region = Rect2(1500, 0, 1500, 1500)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bpugw"]
+atlas = ExtResource("5_x80mo")
+region = Rect2(3000, 0, 1500, 1500)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gjjrj"]
+atlas = ExtResource("5_x80mo")
+region = Rect2(4500, 0, 1500, 1500)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vvxqx"]
+atlas = ExtResource("5_x80mo")
+region = Rect2(6000, 0, 1500, 1500)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cdpnt"]
+atlas = ExtResource("5_x80mo")
+region = Rect2(7500, 0, 1500, 1500)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8u6ia"]
+atlas = ExtResource("5_x80mo")
+region = Rect2(9000, 0, 1500, 1500)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6i7po"]
+atlas = ExtResource("5_x80mo")
+region = Rect2(10500, 0, 1500, 1500)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_alm5g"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_splo0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_eq6nc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bpugw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gjjrj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vvxqx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cdpnt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8u6ia")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6i7po")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vvxqx"]
+size = Vector2(413, 1253.5)
+
+[node name="mainroom" type="Sprite2D" unique_id=1102024787]
+texture = SubResource("ImageTexture_alm5g")
+
+[node name="background" type="Node2D" parent="." unique_id=1108931749]
+
+[node name="wallpaper" type="Sprite2D" parent="background" unique_id=263329755]
+position = Vector2(1920, 1080)
+texture = ExtResource("1_ooabc")
+
+[node name="floor" type="Sprite2D" parent="background" unique_id=1661915782]
+position = Vector2(1918, 1081)
+texture = ExtResource("2_hm42l")
+
+[node name="lineart" type="Sprite2D" parent="background" unique_id=250204110]
+position = Vector2(1920, 1080)
+texture = ExtResource("3_m3is6")
+
+[node name="fireplace" type="Area2D" parent="background" unique_id=194756859]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="background/fireplace" unique_id=1296391027]
+position = Vector2(1918.5, 1043.5)
+shape = SubResource("RectangleShape2D_alm5g")
+
+[node name="inside" type="Sprite2D" parent="background/fireplace" unique_id=1825021921]
+position = Vector2(1916, 1081)
+texture = ExtResource("4_x2edj")
+
+[node name="fire" type="AnimatedSprite2D" parent="background/fireplace" unique_id=1763446792]
+position = Vector2(1907.9999, 1116.0001)
+scale = Vector2(0.3188752, 0.27700004)
+sprite_frames = SubResource("SpriteFrames_alm5g")
+autoplay = "default"
+frame_progress = 0.86845237
+
+[node name="outside" type="Sprite2D" parent="background/fireplace" unique_id=1242615507]
+position = Vector2(1919, 1080)
+texture = ExtResource("6_80elh")
+
+[node name="desk" type="Sprite2D" parent="." unique_id=1754993789]
+position = Vector2(1916, 1083)
+texture = ExtResource("7_it0sf")
+
+[node name="door" type="Area2D" parent="." unique_id=389498212]
+script = ExtResource("8_ooabc")
+closed_texture = ExtResource("9_7r2q6")
+open_texture = ExtResource("10_fxu7p")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="door" unique_id=1760449824]
+position = Vector2(3556.5, 1039)
+shape = SubResource("RectangleShape2D_vvxqx")
+
+[node name="doorclosed" type="Sprite2D" parent="door" unique_id=645604952]
+position = Vector2(1928, 1087)
+texture = ExtResource("9_7r2q6")
+
+[node name="dooropen" type="Sprite2D" parent="door" unique_id=2133105129]
+position = Vector2(1928, 1089)
+texture = ExtResource("11_l2ek2")

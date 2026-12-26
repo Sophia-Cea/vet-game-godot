@@ -15,6 +15,10 @@ run/main_scene="res://game.tscn"
 config/features=PackedStringArray("4.7", "Mobile")
 config/icon="res://icon.svg"
 
+[autoload]
+
+GameData="*uid://c5fgsg0ngpe8"
+
 [display]
 
 window/size/viewport_width=3840

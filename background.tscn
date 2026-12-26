@@ -1,14 +1,21 @@
 [gd_scene format=3 uid="uid://dqtvarrbdob7v"]
 
-[ext_resource type="Texture2D" uid="uid://c7fg07b53b2bd" path="res://images/backgrounds/backgroundmain.png" id="1_i7s6n"]
+[ext_resource type="Texture2D" uid="uid://c3pdvfx12dgn7" path="res://images/Main Room/Wallpaper.png" id="1_6i7po"]
+[ext_resource type="Texture2D" uid="uid://bcwfkte1hsrsv" path="res://images/Main Room/Floor.png" id="2_e8087"]
 [ext_resource type="Texture2D" uid="uid://dr1ncjx357nqa" path="res://images/mainroom/fire/firesheet.png" id="2_xehqc"]
+[ext_resource type="Texture2D" uid="uid://d0t8psbaad8us" path="res://images/Main Room/Pillars.png" id="3_b3bg0"]
 [ext_resource type="Texture2D" uid="uid://ctyns12n3uwj" path="res://images/mainroom/deskNew.png" id="3_eq6nc"]
+[ext_resource type="Texture2D" uid="uid://cudp5yxod4v7e" path="res://images/Main Room/Fireplace/Fireplace Inside.png" id="4_8umsc"]
 [ext_resource type="Script" uid="uid://108jgcs4f07n" path="res://area_2d.gd" id="4_bpugw"]
 [ext_resource type="Texture2D" uid="uid://cs6a4wubi110a" path="res://images/mainroom/door_open.png" id="5_bpugw"]
 [ext_resource type="Texture2D" uid="uid://oq3ous4iykdp" path="res://images/mainroom/door_closed.png" id="5_gjjrj"]
+[ext_resource type="Texture2D" uid="uid://1gwkpi4a6g6t" path="res://images/Main Room/Fireplace/Fireplace Outside.png" id="6_7kmkt"]
 [ext_resource type="Texture2D" uid="uid://bgfp376lucvam" path="res://images/mainroom/doorway_right.png" id="7_gjjrj"]
 
 [sub_resource type="ImageTexture" id="ImageTexture_alm5g"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_alm5g"]
+size = Vector2(1019, 567)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_splo0"]
 atlas = ExtResource("2_xehqc")
@@ -77,38 +84,61 @@ animations = [{
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_vvxqx"]
 size = Vector2(413, 1253.5)
 
-[node name="background" type="Sprite2D" unique_id=1102024787]
+[node name="mainroom" type="Sprite2D" unique_id=1102024787]
 texture = SubResource("ImageTexture_alm5g")
 
-[node name="Backgroundmain" type="Sprite2D" parent="." unique_id=122167925]
-position = Vector2(1919.7501, 1079.7189)
-scale = Vector2(1.0001302, 1.0002605)
-texture = ExtResource("1_i7s6n")
+[node name="background" type="Node2D" parent="." unique_id=1108931749]
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1763446792]
-position = Vector2(1911.8435, 1111.75)
+[node name="wallpaper" type="Sprite2D" parent="background" unique_id=263329755]
+position = Vector2(1920, 1080)
+texture = ExtResource("1_6i7po")
+
+[node name="floor" type="Sprite2D" parent="background" unique_id=1661915782]
+position = Vector2(1918, 1081)
+texture = ExtResource("2_e8087")
+
+[node name="lineart" type="Sprite2D" parent="background" unique_id=250204110]
+position = Vector2(1920, 1080)
+texture = ExtResource("3_b3bg0")
+
+[node name="fireplace" type="Area2D" parent="background" unique_id=194756859]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="background/fireplace" unique_id=1296391027]
+position = Vector2(1918.5, 1043.5)
+shape = SubResource("RectangleShape2D_alm5g")
+
+[node name="inside" type="Sprite2D" parent="background/fireplace" unique_id=1825021921]
+position = Vector2(1916, 1081)
+texture = ExtResource("4_8umsc")
+
+[node name="fire" type="AnimatedSprite2D" parent="background/fireplace" unique_id=1763446792]
+position = Vector2(1907.9999, 1116.0001)
 scale = Vector2(0.3188752, 0.27700004)
 sprite_frames = SubResource("SpriteFrames_alm5g")
 autoplay = "default"
 frame_progress = 0.86845237
 
+[node name="outside" type="Sprite2D" parent="background/fireplace" unique_id=1242615507]
+position = Vector2(1919, 1080)
+texture = ExtResource("6_7kmkt")
+
 [node name="desk" type="Sprite2D" parent="." unique_id=1754993789]
 position = Vector2(1916, 1083)
 texture = ExtResource("3_eq6nc")
 
-[node name="Area2D" type="Area2D" parent="." unique_id=389498212]
+[node name="door" type="Area2D" parent="." unique_id=389498212]
 script = ExtResource("4_bpugw")
 closed_texture = ExtResource("5_gjjrj")
 open_texture = ExtResource("5_bpugw")
 
-[node name="Sprite2D" type="Sprite2D" parent="Area2D" unique_id=645604952]
-position = Vector2(1932, 1064)
-texture = ExtResource("5_gjjrj")
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1760449824]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="door" unique_id=1760449824]
 position = Vector2(3556.5, 1039)
 shape = SubResource("RectangleShape2D_vvxqx")
 
-[node name="Sprite2D2" type="Sprite2D" parent="Area2D" unique_id=2133105129]
+[node name="doorclosed" type="Sprite2D" parent="door" unique_id=645604952]
+position = Vector2(1932, 1064)
+texture = ExtResource("5_gjjrj")
+
+[node name="dooropen" type="Sprite2D" parent="door" unique_id=2133105129]
 position = Vector2(1935, 1065)
 texture = ExtResource("7_gjjrj")

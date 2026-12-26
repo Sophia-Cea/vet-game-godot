@@ -1,0 +1,319 @@
+{
+    "paige" : {
+        "walkingAnimation" : {
+            "path" : "images/patients/paige/Walk/",
+            "images" : [
+                "WalkPass1.png",
+                "WalkUp2.png",
+                "WalkContact3.png",
+                "WalkDown4.png",
+                "WalkPass5.png",
+                "WalkUp6.png",
+                "WalkContact7.png",
+                "WalkDown8.png"
+            ],
+            "duration" : 1,
+            "scale" : 0.22,
+            "isFlipped" : false
+        },
+        "idleAnimation" : {
+            "path" : "images/patients/paige/",
+            "images" : [
+                "Stand.png"
+            ],
+            "duration" : 3,
+            "scale" : 0.22,
+            "isFlipped" : false
+        },
+        "talkingAnimation" : {
+            "path" : "images/patients/paige/",
+            "images" : [
+                "Blink/Blink1.png", "Blink/Blink2.png", "Blink/Blink3.png", "Blink/Blink2.png", "Blink/Blink1.png", 
+                "Stand.png", "Stand.png", "Stand.png", "Stand.png", "Stand.png", "Stand.png", 
+                "Stand.png", "Stand.png", "Stand.png", "Stand.png", "Stand.png", "Stand.png", 
+                "Stand.png", "Stand.png", "Stand.png", "Stand.png", "Stand.png", "Stand.png", 
+                "Stand.png", "Stand.png", "Stand.png", "Stand.png", "Stand.png", "Stand.png"
+            ],
+            "duration" : 3,
+            "scale" : 0.22,
+            "isFlipped" : false
+        },
+        "potentialIllnesses" : ["fleas", "tummy ache", "ear infection", "dehydration", "die of beetus", "itchy pp", "sniffles"],
+        "rarity" : "common"
+    },
+
+    "wolf" : {
+        "walkingAnimation" : {
+            "path" : "images/patients/wolf/",
+            "images" : [
+                "walk1.png",
+                "walk2.png",
+                "walk3.png",
+                "walk4.png"
+            ],
+            "duration" : 1,
+            "scale" : 0.3,
+            "isFlipped" : true
+        },
+        "idleAnimation" : {
+            "path" : "images/patients/wolf/",
+            "images" : [
+                "stand.png"
+            ],
+            "duration" : 3,
+            "scale" : 0.3,
+            "isFlipped" : false
+        },
+        "talkingAnimation" : {
+            "path" : "images/patients/wolf/",
+            "images" : [
+                "stand.png"
+            ],
+            "duration" : 3,
+            "scale" : 0.3,
+            "isFlipped" : false
+        },
+        "potentialIllnesses" : ["fleas", "tummy ache", "ear infection", "dehydration", "die of beetus", "itchy pp", "sniffles"],
+        "rarity" : "rare"
+    },
+
+    "unicorn" : {
+        "walkingAnimation" : {
+            "path" : "images/patients/unicorn/",
+            "images" : [
+                "Walk1.png",
+                "Walk2.png",
+                "Walk3.png",
+                "Walk4.png"
+            ],
+            "duration" : 1,
+            "scale" : 0.3,
+            "isFlipped" : true
+        },
+        "idleAnimation" : {
+            "path" : "images/patients/unicorn/",
+            "images" : [
+                "Stand.png"
+            ],
+            "duration" : 3,
+            "scale" : 0.3,
+            "isFlipped" : false
+        },
+        "talkingAnimation" : {
+            "path" : "images/patients/unicorn/",
+            "images" : [
+                "Stand.png"
+            ],
+            "duration" : 3,
+            "scale" : 0.3,
+            "isFlipped" : false
+        },
+        "potentialIllnesses" : ["fleas", "tummy ache", "ear infection", "dehydration", "die of beetus", "itchy pp", "sniffles"],
+        "rarity" : "super rare"
+    },
+
+    "dragon" : {
+        "walkingAnimation" : {
+            "path" : "images/patients/dragon/",
+            "images" : [
+                "Walk1.png",
+                "Walk2.png",
+                "Walk3.png",
+                "Walk4.png"
+            ],
+            "duration" : 1,
+            "scale" : 0.3,
+            "isFlipped" : true
+        },
+        "idleAnimation" : {
+            "path" : "images/patients/dragon/",
+            "images" : [
+                "Stand.png"
+            ],
+            "duration" : 3,
+            "scale" : 0.3,
+            "isFlipped" : false
+        },
+        "talkingAnimation" : {
+            "path" : "images/patients/dragon/",
+            "images" : [
+                "Stand.png"
+            ],
+            "duration" : 3,
+            "scale" : 0.3,
+            "isFlipped" : false
+        },
+        "potentialIllnesses" : ["fleas", "tummy ache", "ear infection", "dehydration", "die of beetus", "itchy pp", "sniffles"],
+        "rarity" : "legendary"
+    },
+
+    "owl" : {
+        "walkingAnimation" : {
+            "path" : "images/patients/owl/",
+            "images" : [
+                "Walk1.png",
+                "Walk2.png",
+                "Walk3.png",
+                "Walk4.png"
+            ],
+            "duration" : 1,
+            "scale" : 0.3,
+            "isFlipped" : true
+        },
+        "idleAnimation" : {
+            "path" : "images/patients/owl/",
+            "images" : [
+                "Stand.png"
+            ],
+            "duration" : 3,
+            "scale" : 0.3,
+            "isFlipped" : false
+        },
+        "talkingAnimation" : {
+            "path" : "images/patients/owl/",
+            "images" : [
+                "Stand.png"
+            ],
+            "duration" : 3,
+            "scale" : 0.3,
+            "isFlipped" : false
+        },
+        "potentialIllnesses" : ["fleas", "tummy ache", "ear infection", "dehydration", "die of beetus", "itchy pp", "sniffles"],
+        "rarity" : "uncommon"
+    },
+
+    "fox" : {
+        "walkingAnimation" : {
+            "path" : "images/patients/fox/",
+            "images" : [
+                "Walk1.png",
+                "Walk2.png",
+                "Walk3.png",
+                "Walk4.png"
+            ],
+            "duration" : 1,
+            "scale" : 0.3,
+            "isFlipped" : true
+        },
+        "idleAnimation" : {
+            "path" : "images/patients/fox/",
+            "images" : [
+                "Stand.png"
+            ],
+            "duration" : 3,
+            "scale" : 0.3,
+            "isFlipped" : false
+        },
+        "talkingAnimation" : {
+            "path" : "images/patients/fox/",
+            "images" : [
+                "Stand.png"
+            ],
+            "duration" : 3,
+            "scale" : 0.3,
+            "isFlipped" : false
+        },
+        "potentialIllnesses" : ["fleas", "tummy ache", "ear infection", "dehydration", "die of beetus", "itchy pp", "sniffles"],
+        "rarity" : "uncommon"
+    },
+
+    "rabbit" : {
+        "walkingAnimation" : {
+            "path" : "images/patients/rabbit/",
+            "images" : [
+                "Walk1.png",
+                "Walk2.png",
+                "Walk3.png",
+                "Walk4.png"
+            ],
+            "duration" : 1,
+            "scale" : 0.3,
+            "isFlipped" : true
+        },
+        "idleAnimation" : {
+            "path" : "images/patients/rabbit/",
+            "images" : [
+                "Stand.png"
+            ],
+            "duration" : 3,
+            "scale" : 0.3,
+            "isFlipped" : false
+        },
+        "talkingAnimation" : {
+            "path" : "images/patients/rabbit/",
+            "images" : [
+                "Stand.png"
+            ],
+            "duration" : 3,
+            "scale" : 0.3,
+            "isFlipped" : false
+        },
+        "potentialIllnesses" : ["fleas", "tummy ache", "ear infection", "dehydration", "die of beetus", "itchy pp", "sniffles"],
+        "rarity" : "common"
+    },
+
+    "cat" : {
+        "walkingAnimation" : {
+            "path" : "images/patients/cat/",
+            "images" : [
+                "paigeWalking1.png",
+                "paigeWalking2.png",
+                "paigeWalking3.png",
+                "paigeWalking4.png"
+            ],
+            "duration" : 1,
+            "scale" : 0.3,
+            "isFlipped" : true
+        },
+        "idleAnimation" : {
+            "path" : "images/patients/cat/",
+            "images" : [
+                "paigeIdle1.png"
+            ],
+            "duration" : 3,
+            "scale" : 0.3,
+            "isFlipped" : false
+        },
+        "idleAnimations" : [
+            {
+                "path" : "images/patients/cat/",
+                "images" : [
+                    "Blink1.png", "Blink2.png", "Blink3.png", "Blink4.png", "Blink5.png", 
+                    "Blink6.png", "Blink7.png", "Blink8.png", "Blink9.png", "Blink10.png", 
+                    "Blink11.png", "Blink12.png", "Blink13.png", "Blink14.png", "Blink15.png", 
+                    "Blink16.png"
+                ],
+                "duration" : 3,
+                "scale" : 0.3,
+                "isFlipped" : false
+            },
+            {
+                "path" : "images/patients/cat/",
+                "images" : [
+                    "sitting-1.png"
+                ],
+                "duration" : 3,
+                "scale" : 0.3,
+                "isFlipped" : false
+            }
+        ],
+
+        "talkingAnimation" : {
+            "path" : "images/patients/cat/",
+            "images" : [
+                "Blink1.png", "Blink2.png", "Blink3.png", "Blink4.png", "Blink5.png", 
+                "Blink6.png", "Blink7.png", "Blink8.png", "Blink9.png", "Blink10.png", 
+                "Blink11.png", "Blink12.png", "Blink13.png", "Blink14.png", "Blink15.png", 
+                "Blink16.png"
+            ],
+            "duration" : 3,
+            "scale" : 0.3,
+            "isFlipped" : false
+        },
+        "potentialIllnesses" : ["fleas", "tummy ache", "ear infection", "dehydration", "die of beetus", "itchy pp", "sniffles"],
+        "rarity" : "common"
+    }
+
+
+
+}

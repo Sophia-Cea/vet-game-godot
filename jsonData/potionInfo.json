@@ -1,0 +1,134 @@
+{
+    "potion ingredients" : {
+        "path" : "images/potionRoom/potionIngredients/",
+        "Black Ball" : {
+            "path" : "black_ball.png",
+            "scale" : 5
+        },
+        "Blue Ball" : {
+            "path" : "blue_ball.png",
+            "scale" : 5
+        },
+        "Red Ball" : {
+            "path" : "red_ball.png",
+            "scale" : 5
+        },
+        "Blue Crumbs" : {
+            "path" : "blue_crumbs.png",
+            "scale" : 5
+        },
+        "Orange Crumbs" : {
+            "path" : "orange_crumbs.png",
+            "scale" : 5
+        },
+        "Purple Crumbs" : {
+            "path" : "purple_crumbs.png",
+            "scale" : 5
+        },
+        "Red Crumbs" : {
+            "path" : "red_crumbs.png",
+            "scale" : 5
+        },
+        "Yellow Crumbs" : {
+            "path" : "yellow_crumbs.png",
+            "scale" : 5
+        },
+        "Bones" : {
+            "path" : "bones.png",
+            "scale" : 5
+        },
+        "Gold Nugget" : {
+            "path" : "gold_nugget.png",
+            "scale" : 5
+        },
+        "Slime Glob" : {
+            "path" : "slime_glob.png",
+            "scale" : 5
+        },
+        "Mushroom Blue" : {
+            "path" : "mushroom_blue.png",
+            "scale" : 5
+        },
+        "Mushroom Green" : {
+            "path" : "mushroom_green.png",
+            "scale" : 5
+        },
+        "Mushroom Orange" : {
+            "path" : "mushroom_orange.png",
+            "scale" : 5
+        },
+        "Mushroom Purple" : {
+            "path" : "mushroom_purple.png",
+            "scale" : 5
+        },
+        "Mushroom Red" : {
+            "path" : "mushroom_red.png",
+            "scale" : 5
+        },
+        "Honeycomb" : {
+            "path" : "honeycomb.png",
+            "scale" : 0.05
+        },
+        "Sapling" : {
+            "path" : "sapling.png",
+            "scale" : 0.1
+        }
+    },
+
+    "potions" : {
+        "potionOfRed" : {
+            "image" : "potion_red.png",
+            "recipe" : [
+                "Yellow Crumbs",
+                "Slime Glob",
+                "Red Ball"
+            ],
+            "illnesses" : [
+                "halitosis"
+            ]
+        },
+        "potionOfBlue" : {
+            "image" : "potion_blue.png",
+            "recipe" : [
+                "Black Ball",
+                "Blue Ball",
+                "Blue Crumbs"
+            ],
+            "illnesses" : [
+                "die of beetus"
+            ]
+        },
+        "Slick Throat Syrup" : {
+            "image" : "slick-throat-syrup.png",
+            "recipe" : [
+                "Sapling",
+                "Honeycomb"
+            ],
+            "illnesses" : [
+                "Scullery Cough"
+            ]
+        }
+    },
+
+
+
+
+
+
+
+
+    "potionRecipes" : {
+        "potionOfRed" : {
+            "image" : "images/potionRoom/potionBottles/potion_red.png",
+            "yellow_crumbs" : 1,
+            "slime_glob" : 2,
+            "red_ball" : 1
+        },
+        "potionOfBlue" : {
+            "image" : "images/potionRoom/potionBottles/potion_blue.png",
+            "mushroom_blue" : 2,
+            "mushroom_orange" : 1,
+            "bones" : 1
+        }
+    }
+}

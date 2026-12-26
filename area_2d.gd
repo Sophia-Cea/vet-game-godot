@@ -4,7 +4,7 @@ extends Area2D
 @export var closed_texture: Texture2D
 @export var open_texture: Texture2D
 
-@onready var sprite: Sprite2D = $Sprite2D
+@onready var sprite: Sprite2D = $doorclosed
 @onready var collision_shape: CollisionShape2D = $CollisionShape2D
 
 func _ready() -> void:

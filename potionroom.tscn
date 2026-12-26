@@ -1,10 +1,60 @@
 [gd_scene format=3 uid="uid://cnp6fsry75sg6"]
 
-[ext_resource type="Texture2D" uid="uid://41kuexrxyhry" path="res://images/backgrounds/potionroom.png" id="1_cv22k"]
+[ext_resource type="Texture2D" uid="uid://bsmun511w526" path="res://images/Brew Room/Wallpaper.png" id="1_e4yr1"]
+[ext_resource type="Script" uid="uid://cdbng1atv0aj2" path="res://potionroom.gd" id="1_mdoy1"]
+[ext_resource type="Texture2D" uid="uid://ci0qei1qde7p2" path="res://images/Brew Room/Floor.png" id="2_n42pa"]
+[ext_resource type="Texture2D" uid="uid://cadh3j84ejux0" path="res://images/Brew Room/RoomLineart.png" id="3_mdoy1"]
+[ext_resource type="Texture2D" uid="uid://c47c03nstqtpl" path="res://images/Brew Room/PotStones.png" id="4_j0mak"]
+[ext_resource type="Texture2D" uid="uid://brme6m64v4knh" path="res://images/Brew Room/Pot.png" id="5_6wt01"]
+[ext_resource type="Texture2D" uid="uid://gdn31hiivrrj" path="res://images/Brew Room/Window.png" id="6_sfxk8"]
+[ext_resource type="Texture2D" uid="uid://b2odbsoapc0rq" path="res://images/Brew Room/Extra Furnishings/shelf.png" id="7_bwgt2"]
+[ext_resource type="Texture2D" uid="uid://c5thghxewj42m" path="res://images/Brew Room/Extra Furnishings/table.png" id="8_p10o4"]
+[ext_resource type="PackedScene" uid="uid://cx3abkwaq85jv" path="res://brewing.tscn" id="10_j0mak"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_alm5g"]
+radius = 301.0814
 
 [node name="potionroom" type="Node2D" unique_id=2020260413]
+script = ExtResource("1_mdoy1")
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2042422832]
+[node name="background" type="Sprite2D" parent="." unique_id=1443101321]
 position = Vector2(1920, 1080)
-scale = Vector2(1, 1.0000001)
-texture = ExtResource("1_cv22k")
+texture = ExtResource("1_e4yr1")
+
+[node name="floor" type="Sprite2D" parent="background" unique_id=139188770]
+position = Vector2(4, -4)
+texture = ExtResource("2_n42pa")
+
+[node name="lineart" type="Sprite2D" parent="background" unique_id=1556712728]
+position = Vector2(1, -2)
+texture = ExtResource("3_mdoy1")
+
+[node name="potstones" type="Sprite2D" parent="background" unique_id=1815897232]
+texture = ExtResource("4_j0mak")
+
+[node name="window" type="Sprite2D" parent="background" unique_id=1828936372]
+texture = ExtResource("6_sfxk8")
+
+[node name="shelf" type="Sprite2D" parent="." unique_id=698592735]
+visible = false
+position = Vector2(1920, 1080)
+texture = ExtResource("7_bwgt2")
+
+[node name="table" type="Sprite2D" parent="." unique_id=1298761980]
+visible = false
+position = Vector2(1919, 1083)
+texture = ExtResource("8_p10o4")
+
+[node name="pot" type="Area2D" parent="." unique_id=933993267]
+
+[node name="potimage" type="Sprite2D" parent="pot" unique_id=866630493]
+position = Vector2(1920, 1080)
+texture = ExtResource("5_6wt01")
+
+[node name="potcollision" type="CollisionShape2D" parent="pot" unique_id=607752049]
+position = Vector2(1901, 1512)
+shape = SubResource("CircleShape2D_alm5g")
+
+[node name="brewing" parent="." unique_id=822523855 instance=ExtResource("10_j0mak")]
+
+[connection signal="input_event" from="pot" to="." method="_on_pot_input_event"]

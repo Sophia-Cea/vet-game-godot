@@ -11,6 +11,9 @@ signal bottom_clicked
 @onready var btn_top: Control = $uparrow
 @onready var btn_bottom: Control = $downarrow
 
+func _ready() -> void:
+	add_to_group("main_ui")
+
 func update_arrows(can_left: bool, can_right: bool, can_up: bool, can_down: bool) -> void:
 	btn_left.visible = can_left
 	btn_right.visible = can_right

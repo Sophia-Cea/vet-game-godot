@@ -1,0 +1,69 @@
+{
+    "plant1": {
+        "name" : "Plant 1",
+        "path" : "images/garden/plant1/",
+        "seed" : "seed.png",
+        "seedPouch" : "seed-bag.png",
+        "in betweens" : [
+            "sprout.png",
+            "plant1.png",
+            "plant2.png"
+        ],
+        "item image" : "flower.png",
+        "fullgrown" : "flower.png",
+        "growTime" : [
+            0.02,
+            0.02,
+            0.02,
+            0.02
+        ], "size" : [105,320],
+        "offset" : [-10, -10],
+        "testing" : false
+    },
+
+    "plant2": {
+        "name" : "Plant 2",
+        "path" : "images/garden/plant1/",
+        "seed" : "seed.png",
+        "seedPouch" : "seed-bag.png",
+        "in betweens" : [
+            "sprout.png",
+            "plant1.png",
+            "plant2.png"
+        ],
+        "item image" : "flower.png",
+        "fullgrown" : "flower.png",
+        "growTime" : [
+            0.01,
+            0.01,
+            0.01,
+            0.02
+        ],
+        "size" : [105,320],
+        "offset" : [-10, -10],
+        "testing" : false
+    },
+
+    "sapling": {
+        "name" : "Sapling",
+        "path" : "images/garden/sapling/",
+        "seed" : "seed.png",
+        "seedPouch" : "seed-bag.png",
+        "in betweens" : [
+            "plant1.png",
+            "plant2.png",
+            "plant3.png"
+        ],
+        "item image" : "plant4.png",
+        "fullgrown" : "plant4.png",
+        "growTime" : [
+            0.02,
+            0.02,
+            0.01,
+            0.02
+        ],
+        "size" : [105,160],
+        "offset" : [-30, -10],
+        "testing" : false
+    }
+}
