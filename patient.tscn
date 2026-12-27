@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://bqohsyymh0hnq"]
+
+[ext_resource type="Script" uid="uid://clpvgt6jxo8u6" path="res://patient.gd" id="1_solxw"]
+[ext_resource type="SpriteFrames" uid="uid://qu82ry05fglj" path="res://images/Characters/Paige1/spritesheet.tres" id="2_f6pma"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_f6pma"]
+
+[node name="Patient" type="Area2D" unique_id=1981890791]
+script = ExtResource("1_solxw")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=744516172]
+sprite_frames = ExtResource("2_f6pma")
+animation = &"walk"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1776898049]
+shape = SubResource("RectangleShape2D_f6pma")
+
+[node name="IdleTimer" type="Timer" parent="." unique_id=869364552]
+
+[node name="SpeechBubble" type="Sprite2D" parent="." unique_id=1953148364]
+
+[node name="BubbleLabel" type="Label" parent="SpeechBubble" unique_id=57760876]
+offset_right = 40.0
+offset_bottom = 23.0

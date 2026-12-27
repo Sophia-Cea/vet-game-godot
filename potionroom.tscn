@@ -17,23 +17,27 @@ radius = 301.0814
 [node name="potionroom" type="Node2D" unique_id=2020260413]
 script = ExtResource("1_mdoy1")
 
-[node name="background" type="Sprite2D" parent="." unique_id=1443101321]
-position = Vector2(1920, 1080)
+[node name="background" type="Node2D" parent="." unique_id=1382743088]
+
+[node name="wall" type="Sprite2D" parent="background" unique_id=1443101321]
+position = Vector2(1927, 1084)
 texture = ExtResource("1_e4yr1")
 
+[node name="window" type="Sprite2D" parent="background" unique_id=1828936372]
+position = Vector2(1927, 1084)
+texture = ExtResource("6_sfxk8")
+
+[node name="potstones" type="Sprite2D" parent="background" unique_id=1815897232]
+position = Vector2(1927, 1084)
+texture = ExtResource("4_j0mak")
+
 [node name="floor" type="Sprite2D" parent="background" unique_id=139188770]
-position = Vector2(4, -4)
+position = Vector2(1931, 1080)
 texture = ExtResource("2_n42pa")
 
 [node name="lineart" type="Sprite2D" parent="background" unique_id=1556712728]
-position = Vector2(1, -2)
+position = Vector2(1928, 1082)
 texture = ExtResource("3_mdoy1")
-
-[node name="potstones" type="Sprite2D" parent="background" unique_id=1815897232]
-texture = ExtResource("4_j0mak")
-
-[node name="window" type="Sprite2D" parent="background" unique_id=1828936372]
-texture = ExtResource("6_sfxk8")
 
 [node name="shelf" type="Sprite2D" parent="." unique_id=698592735]
 visible = false
