@@ -17,6 +17,7 @@
 [ext_resource type="Texture2D" uid="uid://cctikc14lk7ul" path="res://images/ui/MiddleBrewBox(Layer3).png" id="10_wknk5"]
 [ext_resource type="Texture2D" uid="uid://ddd1uev8pv26c" path="res://images/ui/FarRightBox(Layer3).png" id="11_fqghe"]
 [ext_resource type="Texture2D" uid="uid://budgfspgbga1y" path="res://images/ui/BrewButton.png" id="13_slbuo"]
+[ext_resource type="Texture2D" uid="uid://c2h4cpiouhlr" path="res://images/ui/BrewedPotionPreviewCircle.png" id="15_5p2g2"]
 
 [node name="brewing" type="Node2D" unique_id=822523855]
 script = ExtResource("1_12jf0")
@@ -106,6 +107,10 @@ centered = false
 
 [node name="FarRightBox" type="Sprite2D" parent="ingredientMenuUi" unique_id=413962592]
 texture = ExtResource("11_fqghe")
+centered = false
+
+[node name="PotionPreview" type="Sprite2D" parent="ingredientMenuUi/FarRightBox" unique_id=617273689]
+texture = ExtResource("15_5p2g2")
 centered = false
 
 [node name="CauldronDropZone" type="Control" parent="." unique_id=1767658984]

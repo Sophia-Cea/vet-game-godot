@@ -11,7 +11,7 @@ const INGREDIENT_LIMIT: int = 5
 @onready var potions_grid: GridContainer = $ingredientMenuUi/PotionsScroll/PotionsGrid
 @onready var cauldron_drop_zone: Control = $CauldronDropZone
 @onready var cauldron_ingredients_row: HBoxContainer = $scroll/CauldronIngredients
-@onready var brew_button: Button = $BrewButton
+@onready var brew_button: TextureButton = $BrewButton
 
 var current_ingredients: Array[String] = []
 var matched_potion: String = ""
