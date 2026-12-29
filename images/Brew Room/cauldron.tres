@@ -1,0 +1,75 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://0ms60k55jxpy"]
+
+[sub_resource type="AtlasTexture" id="atlas_0"]
+region = Rect2(0, 0, 1041, 1014)
+
+[sub_resource type="AtlasTexture" id="atlas_1"]
+region = Rect2(1041, 0, 1041, 1014)
+
+[sub_resource type="AtlasTexture" id="atlas_2"]
+region = Rect2(2082, 0, 1041, 1014)
+
+[sub_resource type="AtlasTexture" id="atlas_3"]
+region = Rect2(3123, 0, 1041, 1014)
+
+[sub_resource type="AtlasTexture" id="atlas_4"]
+region = Rect2(4164, 0, 1041, 1014)
+
+[sub_resource type="AtlasTexture" id="atlas_5"]
+region = Rect2(5205, 0, 1041, 1014)
+
+[sub_resource type="AtlasTexture" id="atlas_6"]
+region = Rect2(6246, 0, 1041, 1014)
+
+[sub_resource type="AtlasTexture" id="atlas_7"]
+region = Rect2(7287, 0, 1041, 1014)
+
+[sub_resource type="AtlasTexture" id="atlas_8"]
+region = Rect2(8328, 0, 1041, 1014)
+
+[sub_resource type="AtlasTexture" id="atlas_9"]
+region = Rect2(9369, 0, 1041, 1014)
+
+[sub_resource type="AtlasTexture" id="atlas_10"]
+region = Rect2(10410, 0, 1041, 1014)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("atlas_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("atlas_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("atlas_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("atlas_3")
+}, {
+"duration": 1.0,
+"texture": SubResource("atlas_4")
+}, {
+"duration": 1.0,
+"texture": SubResource("atlas_5")
+}, {
+"duration": 1.0,
+"texture": SubResource("atlas_6")
+}, {
+"duration": 1.0,
+"texture": SubResource("atlas_7")
+}, {
+"duration": 1.0,
+"texture": SubResource("atlas_8")
+}, {
+"duration": 1.0,
+"texture": SubResource("atlas_9")
+}, {
+"duration": 1.0,
+"texture": SubResource("atlas_10")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 12.0
+}]

@@ -58,6 +58,22 @@ region = Rect2(3336, 2160, 1668, 2160)
 atlas = ExtResource("1_qon2s")
 region = Rect2(5004, 2160, 1668, 2160)
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_qon2s"]
+atlas = ExtResource("1_qon2s")
+region = Rect2(0, 2160, 1668, 2160)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hrk8c"]
+atlas = ExtResource("1_qon2s")
+region = Rect2(1668, 2160, 1668, 2160)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4scnc"]
+atlas = ExtResource("1_qon2s")
+region = Rect2(3336, 2160, 1668, 2160)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p3vjb"]
+atlas = ExtResource("1_qon2s")
+region = Rect2(5004, 2160, 1668, 2160)
+
 [sub_resource type="AtlasTexture" id="AtlasTexture_io6eq"]
 atlas = ExtResource("1_qon2s")
 region = Rect2(0, 0, 1668, 2160)
@@ -147,6 +163,23 @@ animations = [{
 }],
 "loop": 1,
 "name": &"idle_blink",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qon2s")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hrk8c")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4scnc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_p3vjb")
+}],
+"loop": 1,
+"name": &"talk",
 "speed": 5.0
 }, {
 "frames": [{

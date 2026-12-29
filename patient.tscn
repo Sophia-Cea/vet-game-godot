@@ -9,8 +9,10 @@
 script = ExtResource("1_solxw")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=744516172]
+position = Vector2(-281.5, -338.5)
+scale = Vector2(0.66247004, 0.6865741)
 sprite_frames = ExtResource("2_f6pma")
-animation = &"walk"
+animation = &"talk"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1776898049]
 shape = SubResource("RectangleShape2D_f6pma")

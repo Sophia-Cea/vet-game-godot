@@ -3,21 +3,20 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://btwbd6tbipsmu"
-path="res://.godot/imported/Cauldron_F1.png-d5809d5405580d022c4b653a688a5f6d.ctex"
+path="res://.godot/imported/Cauldron_F1.png-4496957c2ae65333a7527a7c3367ff2c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://images/PotionRoom/cauldronAnimation/Cauldron_F1.png"
-dest_files=["res://.godot/imported/Cauldron_F1.png-d5809d5405580d022c4b653a688a5f6d.ctex"]
+source_file="res://images/potionRoom/cauldronAnimation/Cauldron_F1.png"
+dest_files=["res://.godot/imported/Cauldron_F1.png-4496957c2ae65333a7527a7c3367ff2c.ctex"]
 
 [params]
 
 compress/mode=0
 compress/high_quality=false
-compress/high_quality_mode=0
 compress/lossy_quality=0.7
 compress/uastc_level=0
 compress/rdo_quality_loss=0.0
@@ -26,8 +25,6 @@ compress/normal_map=0
 compress/channel_pack=0
 mipmaps/generate=false
 mipmaps/limit=-1
-mipmaps/preserve_alpha_test_coverage=false
-mipmaps/alpha_test_threshold=0.5
 roughness/mode=0
 roughness/src_normal=""
 process/channel_remap/red=0

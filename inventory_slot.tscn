@@ -1,6 +1,10 @@
 [gd_scene format=3 uid="uid://ddo435ycvtkkq"]
 
 [ext_resource type="Script" uid="uid://d1bssfaxvexea" path="res://inventory_slot.gd" id="1_42eed"]
+[ext_resource type="Texture2D" uid="uid://10wlf3acsger" path="res://images/ui/OccupiedINVspot.png" id="2_bfyh4"]
+[ext_resource type="Texture2D" uid="uid://b5pl1wppkg1vf" path="res://images/ui/UnoccupiedINVspot.png" id="2_f5bh6"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_xv1yu"]
 
 [node name="InventorySlot" type="PanelContainer" unique_id=1823339878]
 custom_minimum_size = Vector2(200, 200)
@@ -9,11 +13,28 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxEmpty_xv1yu")
 script = ExtResource("1_42eed")
 
-[node name="Icon" type="TextureRect" parent="." unique_id=675071416]
+[node name="filled" type="Sprite2D" parent="." unique_id=1096858040]
+position = Vector2(-526, -646)
+scale = Vector2(1.0000001, 1.0000001)
+texture = ExtResource("2_bfyh4")
+centered = false
+
+[node name="empty" type="Sprite2D" parent="." unique_id=1360019226]
+visible = false
+position = Vector2(-525, -647)
+scale = Vector2(1.0000002, 1.0000002)
+texture = ExtResource("2_f5bh6")
+centered = false
+
+[node name="Icon" type="TextureRect" parent="." unique_id=375141252]
+texture_filter = 1
 layout_mode = 2
-mouse_filter = 2
+offset_transform_enabled = true
+offset_transform_position = Vector2(20, 20)
+offset_transform_scale = Vector2(0.6, 0.6)
 expand_mode = 1
 stretch_mode = 5
 
