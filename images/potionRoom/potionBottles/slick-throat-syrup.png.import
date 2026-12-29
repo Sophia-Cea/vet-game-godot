@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cjbdbjrme3n0k"
-path="res://.godot/imported/slick-throat-syrup.png-081827dfc484e463a0a34ebe24023309.ctex"
+path="res://.godot/imported/slick-throat-syrup.png-63b8a4fcbcaee62a58b524840770d2db.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://images/potionRoom/potionBottles/slick-throat-syrup.png"
-dest_files=["res://.godot/imported/slick-throat-syrup.png-081827dfc484e463a0a34ebe24023309.ctex"]
+source_file="res://images/PotionRoom/potionBottles/slick-throat-syrup.png"
+dest_files=["res://.godot/imported/slick-throat-syrup.png-63b8a4fcbcaee62a58b524840770d2db.ctex"]
 
 [params]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c8i637cr6ol2o"
-path="res://.godot/imported/left_arrow.png-7c6fba4671f58ccb5634afbe2a67a5aa.ctex"
+path="res://.godot/imported/left_arrow.png-2a1d1989984d57eb4f207a9f1e12b7f9.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://images/potionRoom/ui/left_arrow.png"
-dest_files=["res://.godot/imported/left_arrow.png-7c6fba4671f58ccb5634afbe2a67a5aa.ctex"]
+source_file="res://images/PotionRoom/ui/left_arrow.png"
+dest_files=["res://.godot/imported/left_arrow.png-2a1d1989984d57eb4f207a9f1e12b7f9.ctex"]
 
 [params]
 

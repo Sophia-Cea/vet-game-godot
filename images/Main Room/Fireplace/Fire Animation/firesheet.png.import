@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dcg01wf10prjh"
-path="res://.godot/imported/woodframe.png-dae82a5e6ee0d0775f84650d90bd1174.ctex"
+uid="uid://dr1ncjx357nqa"
+path="res://.godot/imported/firesheet.png-5a6b58c8651a5b294dd4acda428ccf98.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://images/mainroom/woodframe.png"
-dest_files=["res://.godot/imported/woodframe.png-dae82a5e6ee0d0775f84650d90bd1174.ctex"]
+source_file="res://images/Main Room/Fireplace/Fire Animation/firesheet.png"
+dest_files=["res://.godot/imported/firesheet.png-5a6b58c8651a5b294dd4acda428ccf98.ctex"]
 
 [params]
 

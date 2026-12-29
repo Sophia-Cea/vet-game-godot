@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://d1beipwd4w1ok"
-path="res://.godot/imported/mushroom_green.png-269d00eec5d92f0c70098bdb11775951.ctex"
+path="res://.godot/imported/mushroom_green.png-57061e348008460221f6bbe5ffd3957d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://images/potionRoom/potionIngredients/mushroom_green.png"
-dest_files=["res://.godot/imported/mushroom_green.png-269d00eec5d92f0c70098bdb11775951.ctex"]
+source_file="res://images/PotionRoom/potionIngredients/mushroom_green.png"
+dest_files=["res://.godot/imported/mushroom_green.png-57061e348008460221f6bbe5ffd3957d.ctex"]
 
 [params]
 

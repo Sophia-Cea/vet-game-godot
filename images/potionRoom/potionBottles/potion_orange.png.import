@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dy28nsifjetd3"
-path="res://.godot/imported/potion_orange.png-5e7ce94c8730727fdf8be1189c2e22ae.ctex"
+path="res://.godot/imported/potion_orange.png-e2af2dc6b99e6b2b6dce03072a62e1c6.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://images/potionRoom/potionBottles/potion_orange.png"
-dest_files=["res://.godot/imported/potion_orange.png-5e7ce94c8730727fdf8be1189c2e22ae.ctex"]
+source_file="res://images/PotionRoom/potionBottles/potion_orange.png"
+dest_files=["res://.godot/imported/potion_orange.png-e2af2dc6b99e6b2b6dce03072a62e1c6.ctex"]
 
 [params]
 

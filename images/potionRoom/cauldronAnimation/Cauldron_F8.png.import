@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://d0cbwqnm7p2yt"
-path="res://.godot/imported/Cauldron_F8.png-dda6ea9fdc48ff7458e5b31ae405e1d2.ctex"
+path="res://.godot/imported/Cauldron_F8.png-caf56171e3143145bcbe60031ab2a4a7.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://images/potionRoom/cauldronAnimation/Cauldron_F8.png"
-dest_files=["res://.godot/imported/Cauldron_F8.png-dda6ea9fdc48ff7458e5b31ae405e1d2.ctex"]
+source_file="res://images/PotionRoom/cauldronAnimation/Cauldron_F8.png"
+dest_files=["res://.godot/imported/Cauldron_F8.png-caf56171e3143145bcbe60031ab2a4a7.ctex"]
 
 [params]
 

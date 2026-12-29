@@ -11,9 +11,12 @@
 script = ExtResource("1_7jktm")
 
 [node name="mainroom" parent="." unique_id=1102024787 instance=ExtResource("2_ryrav")]
+script = null
 
 [node name="potionroom" parent="." unique_id=2020260413 instance=ExtResource("3_ryrav")]
 position = Vector2(-3839, 0)
+
+[node name="CanvasLayer" type="CanvasLayer" parent="potionroom" unique_id=1681576056]
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=675651554]
 position = Vector2(1922, 1230)

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://de6gbovkqvc40"
-path="res://.godot/imported/honeycomb.png-4c1fa216efc682a05a3be32019883899.ctex"
+path="res://.godot/imported/honeycomb.png-e5fa68c3c0fe0da6c6181d4d5aabc03b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://images/potionRoom/potionIngredients/honeycomb.png"
-dest_files=["res://.godot/imported/honeycomb.png-4c1fa216efc682a05a3be32019883899.ctex"]
+source_file="res://images/PotionRoom/potionIngredients/honeycomb.png"
+dest_files=["res://.godot/imported/honeycomb.png-e5fa68c3c0fe0da6c6181d4d5aabc03b.ctex"]
 
 [params]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b1thmj0nvi1ts"
-path="res://.godot/imported/yellow_crumbs.png-142f5ff0a1367f44f956fe25d7b65221.ctex"
+path="res://.godot/imported/yellow_crumbs.png-bcb175d44299730d0a6d628ef62cf5cc.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://images/potionRoom/potionIngredients/yellow_crumbs.png"
-dest_files=["res://.godot/imported/yellow_crumbs.png-142f5ff0a1367f44f956fe25d7b65221.ctex"]
+source_file="res://images/PotionRoom/potionIngredients/yellow_crumbs.png"
+dest_files=["res://.godot/imported/yellow_crumbs.png-bcb175d44299730d0a6d628ef62cf5cc.ctex"]
 
 [params]
 

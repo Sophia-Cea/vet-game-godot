@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://2ppxujxj6qb8"
-path="res://.godot/imported/bones.png-641510d42b30ec0f000f4db13459ab7d.ctex"
+path="res://.godot/imported/bones.png-4893e252dec430594692a0a103404b4e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://images/potionRoom/potionIngredients/bones.png"
-dest_files=["res://.godot/imported/bones.png-641510d42b30ec0f000f4db13459ab7d.ctex"]
+source_file="res://images/PotionRoom/potionIngredients/bones.png"
+dest_files=["res://.godot/imported/bones.png-4893e252dec430594692a0a103404b4e.ctex"]
 
 [params]
 
