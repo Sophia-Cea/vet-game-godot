@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://bhsfa4ruggype"]
+
+[ext_resource type="Script" uid="uid://bwi017wqjtvem" path="res://character.gd" id="1_deud3"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_alm5g"]
+
+[node name="basic character" type="Area2D" unique_id=1926241611]
+script = ExtResource("1_deud3")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=90530400]
+shape = SubResource("RectangleShape2D_alm5g")
+
+[node name="Tail Layer" type="AnimatedSprite2D" parent="." unique_id=698022482]
+
+[node name="Body Layer" type="AnimatedSprite2D" parent="." unique_id=516134052]
+
+[node name="Eyes Layer" type="AnimatedSprite2D" parent="." unique_id=443849756]

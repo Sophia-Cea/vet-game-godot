@@ -1,0 +1,30 @@
+{
+	"paige": {
+		"display_name": "Paige",
+		"path": "images/New Patients/Paige/",
+		"spawn_weight": 10,
+		"faces_left": true,
+		"illnesses": ["Cough", "Stomachache"],
+		"dialog": {
+			"sick": ["It hurts.", "Owwie ;n;", "The plague!!!"],
+			"cured": ["I feel so much better!", "Thank you!"]
+		},
+		"drops": [
+			{ "item": "Honeycomb", "chance": 0.5, "min": 1, "max": 2 },
+			{ "item": "Mushroom Red", "chance": 0.25 }
+		],
+		"animations": {
+			"Healthy Walk": {
+				"Body Layer": { "sheet": "Walk/Healthy Walk/spritesheet.png", "columns": 8, "rows": 2, "frames": 8, "fps": 6 }
+			},
+			"Sick Walk": {
+				"Body Layer": { "sheet": "Walk/Sick Walk/spritesheet.png", "columns": 8, "rows": 2, "frames": 8, "fps": 6}
+			},
+			"Default Idle": {
+				"Tail Layer": {"sheet": "Tail Wag/Big wag/spritesheet.png", "columns": 10, "rows": 4, "frames": 31, "fps": 12},
+				"Body Layer": { "sheet": "Idle/Bounce/spritesheet.png", "columns": 10, "rows": 1, "frames": 10, "fps": 6},
+				"Eyes Layer": { "sheet": "Blink/spritesheet.png", "columns": 10, "rows": 1, "frames": 9, "fps": 10}
+			}
+		}
+	}
+}

@@ -1,7 +1,7 @@
 # mainroom.gd
 extends Sprite2D
 
-const PATIENT_SCENE: PackedScene = preload("res://patient.tscn")
+const PATIENT_SCENE: PackedScene = preload("res://basic_character.tscn")
 
 @export var fallback_frames: SpriteFrames
 
@@ -50,34 +50,18 @@ func _on_spawn_timer_timeout() -> void:
 		spawn_patient()
 
 func spawn_patient() -> void:
-	print("SPAWNING PATIENT | door has open_for_patient: ", door.has_method("open_for_patient"))
-	var chosen: Dictionary = _pick_weighted_species()
-	var frames: SpriteFrames = fallback_frames
-	if ResourceLoader.exists(chosen["frames_path"]):
-		frames = load(chosen["frames_path"]) as SpriteFrames
-
-
-	var patient := PATIENT_SCENE.instantiate()
-	patients_container.add_child(patient)
-
+	var patient: Character = PATIENT_SCENE.instantiate()
+	patient.character_id = Character.pick_random_id()
 	patient.position = spawn_pos
 	patient.walk_speed = randf_range(290.0, 500.0)
-	patient.setup_patient(
-		chosen["name"],
-		chosen["illnesses"].pick_random(),
-		frames
-	)
+	patients_container.add_child(patient)
 	patient.patient_clicked.connect(_on_patient_clicked)
 
-	if door.has_method("open_for_patient"):
-		door.open_for_patient(5.0)
-
-	var destination_x: float = randf_range(min_stop_x, max_stop_x)
-	patient.walk_to(destination_x, patient.State.TALKING)
+	door.open_for_patient(5.0)
+	patient.walk_to(randf_range(min_stop_x, max_stop_x), Character.State.TALKING)
 	
-	var sf : SpriteFrames = patient.animated_sprite.sprite_frames
-	print("Anims: ", sf.get_animation_names(), " | walk frames: ", sf.get_frame_count("walk") if sf.has_animation("walk") else 0, " | pos: ", patient.global_position)
-
+	
+	
 func _pick_weighted_species() -> Dictionary:
 	var total_weight: int = 0
 	for entry in species_table:
@@ -92,4 +76,4 @@ func _pick_weighted_species() -> Dictionary:
 	return species_table[0]
 
 func _on_patient_clicked(patient: Area2D) -> void:
-	print("Clicked patient: ", patient.animal_name, " | Illness: ", patient.illness)
+	print("Clicked patient: ", patient.display_name, " | Illness: ", patient.illness)
