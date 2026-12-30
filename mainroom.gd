@@ -14,8 +14,8 @@ const PATIENT_SCENE: PackedScene = preload("res://patient.tscn")
 @export var min_stop_x: float = 400.0
 @export var max_stop_x: float = 2800.0
 
-@onready var patients_container: Node2D = $background/Patients
-@onready var door: Area2D = $background/door
+@onready var patients_container: Node2D = $Patients
+@onready var door: Area2D = $door
 @onready var spawn_timer: Timer = $PatientSpawnTimer
 
 var species_table: Array[Dictionary] = [
