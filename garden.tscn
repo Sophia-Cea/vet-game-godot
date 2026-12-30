@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://bq7g3v2sm4go5" path="res://images/backgrounds/OldGarden.png" id="1_m30i6"]
 [ext_resource type="Texture2D" uid="uid://b6o26ylsf7pj1" path="res://images/garden/garden-sky.png" id="2_2vcl1"]
+[ext_resource type="Texture2D" uid="uid://du10jo0hmdukv" path="res://images/garden/Bridge.png" id="2_gc0xh"]
 
 [node name="garden" type="Node2D" unique_id=793700552]
 
@@ -9,6 +10,11 @@
 position = Vector2(3841.5, 1080)
 scale = Vector2(1.0003906, 1)
 texture = ExtResource("1_m30i6")
+
+[node name="Bridge" type="Sprite2D" parent="." unique_id=512040864]
+position = Vector2(3841.5, 1080)
+scale = Vector2(1.0003906, 1)
+texture = ExtResource("2_gc0xh")
 
 [node name="Sprite2D2" type="Sprite2D" parent="." unique_id=2010226017]
 z_index = -1
