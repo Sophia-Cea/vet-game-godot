@@ -20,6 +20,15 @@ var start_camera_pos: Vector2
 var is_sliding: bool = false
 
 func _ready() -> void:
+	print("GAME READY")
+	var room := get_node_or_null("mainroom")
+	print("room: ", room)
+	if room:
+		var s: Script = room.get_script()
+		print("script: ", s)
+		if s:
+			print("path: ", s.resource_path, " | can run: ", s.can_instantiate())
+
 	start_camera_pos = camera.position
 
 	ui.left_clicked.connect(_on_left_clicked)
