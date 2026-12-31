@@ -52,13 +52,14 @@ texture = ExtResource("8_p10o4")
 [node name="pot" type="Area2D" parent="." unique_id=933993267]
 
 [node name="potimage" type="Sprite2D" parent="pot" unique_id=866630493]
-position = Vector2(1920, 1080)
+position = Vector2(1946, 1081)
 texture = ExtResource("5_6wt01")
 
 [node name="potcollision" type="CollisionShape2D" parent="pot" unique_id=607752049]
-position = Vector2(1901, 1512)
+position = Vector2(1926, 1481)
 shape = SubResource("CircleShape2D_alm5g")
 
 [node name="brewing" parent="." unique_id=822523855 instance=ExtResource("10_j0mak")]
+visible = false
 
 [connection signal="input_event" from="pot" to="." method="_on_pot_input_event"]
