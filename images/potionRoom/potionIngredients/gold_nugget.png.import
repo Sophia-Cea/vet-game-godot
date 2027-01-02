@@ -3,21 +3,20 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dewggwdjcsk0b"
-path="res://.godot/imported/gold_nugget.png-1b7e7d21ba3ec2be7d5749e7a28d7d40.ctex"
+path="res://.godot/imported/gold_nugget.png-b3fb3a9ba65cc0d2f56575e95418ece8.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://images/PotionRoom/potionIngredients/gold_nugget.png"
-dest_files=["res://.godot/imported/gold_nugget.png-1b7e7d21ba3ec2be7d5749e7a28d7d40.ctex"]
+source_file="res://images/potionRoom/potionIngredients/gold_nugget.png"
+dest_files=["res://.godot/imported/gold_nugget.png-b3fb3a9ba65cc0d2f56575e95418ece8.ctex"]
 
 [params]
 
 compress/mode=0
 compress/high_quality=false
-compress/high_quality_mode=0
 compress/lossy_quality=0.7
 compress/uastc_level=0
 compress/rdo_quality_loss=0.0
@@ -26,8 +25,6 @@ compress/normal_map=0
 compress/channel_pack=0
 mipmaps/generate=false
 mipmaps/limit=-1
-mipmaps/preserve_alpha_test_coverage=false
-mipmaps/alpha_test_threshold=0.5
 roughness/mode=0
 roughness/src_normal=""
 process/channel_remap/red=0
